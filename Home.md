@@ -23,7 +23,7 @@ With Athena, you can trade smarter, not harder.
 ### **Step 1: Set Up Your Server**
 To run Athena, you’ll need a remote Ubuntu virtual server with the following minimum specifications:
 - **12 GB RAM**
-- **6 Vcore CPU**
+- **6 vCore CPU**
 - **60 GB HDD**
 
 This ensures smooth performance for running multiple containers and handling real-time data processing.
