@@ -36,7 +36,7 @@ Docker is the backbone of Athena's architecture. It allows us to create isolated
    - Ensures secure and efficient communication between services.
 
 2. **Athena Container**:  
-   - Built using the **FastAPI framework**, which is one of the best Python frameworks for asynchronous and real-time operations [[2]].  
+   - Built using the **FastAPI framework**, which is one of the best Python frameworks for asynchronous and real-time operations.  
    - Handles data collection, strategy execution, and notifications.
 
 ### **Step 3: Deploy and Run**
